@@ -7,3 +7,23 @@ filezilla/sitemanager.xml
 filezilla/lockfile
 filezilla/queue.sqlite3
 .DS_Store
+
+# Claude Code - only track portable config, ignore ephemeral/local data
+claude/backups/
+claude/cache/
+claude/debug/
+claude/file-history/
+claude/history.jsonl
+claude/mcp-needs-auth-cache.json
+claude/plans/
+claude/plugins/
+claude/projects/
+claude/session-env/
+claude/sessions/
+claude/shell-snapshots/
+claude/stats-cache.json
+claude/statsig/
+claude/tasks/
+claude/telemetry/
+claude/todos/
+claude/.claude/
