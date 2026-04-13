@@ -1,0 +1,9 @@
+gtk-3.0/
+zed/
+htop/
+iterm2/
+filezilla/recentservers.xml
+filezilla/sitemanager.xml
+filezilla/lockfile
+filezilla/queue.sqlite3
+.DS_Store
